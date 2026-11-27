@@ -1,8 +1,8 @@
-# IITPSx Assembler and Emulator
+# Custom Assembler and Emulator
 
 A two-pass assembler (`asm`) and a cycle-accurate emulator (`emu`) for the
-IITPSx processor, written in portable C++11 with no dependencies beyond the
-standard library. Built for the CS2102 IITPSx Processor mini-project.
+Custom processor, written in portable C++11 with no dependencies beyond the
+standard library. Built for the CS2102 Custom Processor mini-project.
 
 ```sh
 make                      # builds ./asm and ./emu
@@ -15,7 +15,7 @@ make                      # builds ./asm and ./emu
 - [Features](#features)
 - [Build](#build)
 - [Quick start](#quick-start)
-- [The IITPSx machine](#the-iitpsx-machine)
+- [The Custom machine](#the-Custom-machine)
 - [Instruction set](#instruction-set)
 - [Assembly language](#assembly-language)
 - [Instruction encoding](#instruction-encoding)
@@ -99,9 +99,9 @@ Registers: A=21 (0x00000015)  B=42 (0x0000002A)  PC=6  SP=65536
 
 Each trace line shows the register state *before* the instruction runs.
 
-## The IITPSx machine
+## The Custom machine
 
-IITPSx is a tiny accumulator machine with a two-entry register stack.
+Custom is a tiny accumulator machine with a two-entry register stack.
 
 | Register | Role |
 | --- | --- |
