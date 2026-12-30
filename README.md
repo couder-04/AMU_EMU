@@ -353,5 +353,4 @@ claims              Summary of implemented features for the project submission
 
 ## License
 
-No license is specified. Add one before redistributing or accepting
-contributions.
+[MIT](LICENSE)
