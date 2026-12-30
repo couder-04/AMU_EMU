@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="AMU_EMU: An assembler and emulator for a 32-bit processor" /></p>
+
 # Custom Assembler and Emulator
 
 A two-pass assembler (`asm`) and a cycle-accurate emulator (`emu`) for the
