@@ -15,7 +15,7 @@ make                      # builds ./asm and ./emu
 - [Features](#features)
 - [Build](#build)
 - [Quick start](#quick-start)
-- [The Custom machine](#the-Custom-machine)
+- [The Custom machine](#the-custom-machine)
 - [Instruction set](#instruction-set)
 - [Assembly language](#assembly-language)
 - [Instruction encoding](#instruction-encoding)
